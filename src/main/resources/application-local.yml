@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cms
+    username: ${DB_USERNAME:cms}
+    password: ${DB_PASSWORD:cms}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: local-dev-secret-key-that-is-at-least-256-bits-long-for-hmac-sha256
